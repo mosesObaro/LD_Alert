@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-09T15:23:23.341888+00:00",
-  "last_updated_lagos": "Monday, 09 November 2026 | 04:23 PM WAT",
+  "last_updated": "2026-11-16T14:58:44.929337+00:00",
+  "last_updated_lagos": "Monday, 16 November 2026 | 03:58 PM WAT",
   "user": {
     "name": "Emuesiri Jessica Agbabune",
     "preferred_first_name": "Emuesiri",
@@ -22,31 +22,32 @@
     ]
   },
   "weekly_plan": {
-    "week_number": 46,
-    "theme": "Succession Planning & Critical-Role Risk Mitigation",
-    "why_matters": "Implementing 9-box talent review boards and multi-tier leadership pipelines across business units.",
+    "week_number": 47,
+    "theme": "Kirkpatrick Level 4 Evaluation & Phillips L&D ROI",
+    "why_matters": "Quantifying the commercial business impact and revenue enablement of technical and OEM certifications.",
     "core_ld": {
-      "title": "Future of healthcare: Extinction or accelerated evolution?",
+      "title": "Prenuvo’s Andrew Lacy on making healthcare proactive",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/the-future-of-healthcare",
-      "date_published": "2026-11-09T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/featured-insights/prenuvos-andrew-lacy-on-making-healthcare-proactive",
+      "date_published": "2026-11-13T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
+        "Skills-based organizations",
         "AI Transformation",
-        "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "Talent Development",
+        "Talent Management"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
-      "relevance_score": 77.5,
+      "relevance_score": 86.2,
       "free": true,
-      "summary": "Shapers of healthcare’s future must evolve under relentless economic pressure. To avoid extinction, they must harness AI and biopharma breakthroughs to innovate clinical and business models.",
+      "summary": "The founder of the whole-body MRI company explains why disease is a process, not binary, and how data and coaching can change a patient’s health trajectory.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
-      "td_africa_application": "Apply the frameworks from 'Future of healthcare: Extinction or accelerated evolution?' directly to refine TD Africa's annual TNA cycle, integrate modular lessons into SIMBA Spark microlearning, and deliver measurable capability metrics for executive reporting.",
+      "td_africa_application": "Apply the frameworks from 'Prenuvo’s Andrew Lacy on making healthcare proactive' directly to refine TD Africa's annual TNA cycle, integrate modular lessons into SIMBA Spark microlearning, and deliver measurable capability metrics for executive reporting.",
       "practical_application": "",
       "free_alternative": null,
       "status": "NOT STARTED",
@@ -55,38 +56,38 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "267e96cc803fcf9dfe76aa209dac2606fb00096cb6517ca92f45154fae43d8bb",
+      "canonical_hash": "f0be26ed2017e61a68a52ec07dcf1a93c31f5e550a11c61a2ab218e1e9814a2d",
       "score_breakdown": {
-        "career_relevance": 60.0,
+        "career_relevance": 95.0,
         "practical_ld_relevance": 50.0,
         "talent_management": 90.0,
         "quality_credibility": 100.0,
         "free_accessibility": 100.0,
         "recency": 100.0,
         "depth_value": 90.0,
-        "total_score": 77.5
+        "total_score": 86.2
       }
     },
     "core_tm": {
-      "title": "How CFOs can make AI pay off",
+      "title": "Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-cfos-can-make-ai-pay-off",
-      "date_published": "2026-11-09T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin",
+      "date_published": "2026-11-16T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "Creating value from AI in finance—and beyond—requires setting measurable targets and redesigning processes. Here’s how.",
+      "summary": "A data center sector leader discusses how shifting economics, energy constraints, and a looming connectivity bottleneck are impacting AI infrastructure development.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "Use this resource to pilot a structured 9-Box talent assessment and succession slate across one critical department at TD Africa.",
@@ -97,7 +98,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "ba3da67288a5f7aa1b6160b6b40a8450023307e33787f97ae545232499808e6f",
+      "canonical_hash": "39a1002a453a13fd621f14cdfcc2294a5b931077b3ed25dfa9fcf76c0bbac5fd",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -110,25 +111,25 @@
       }
     },
     "core_broader": {
-      "title": "Do More With Sustainability Data",
+      "title": "The Silent Eldercare Crisis: How Leaders Can Help",
       "provider": "MIT Sloan Management Review (Workforce & AI)",
       "type": "Research Report / Whitepaper",
-      "url": "https://sloanreview.mit.edu/article/do-more-with-sustainability-data",
-      "date_published": "2026-11-09T12:00:41+00:00",
-      "date_discovered": "2026-11-09T15:23:20.230886+00:00",
+      "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help",
+      "date_published": "2026-11-16T12:46:23+00:00",
+      "date_discovered": "2026-11-16T14:58:39.630224+00:00",
       "duration": "Self-paced",
       "cost": "Free Audit Available",
       "pricing_type": "Free Content",
       "topics": [
-        "AI Governance",
         "People Analytics",
         "Talent Agility",
+        "AI Governance",
         "Skills Strategy"
       ],
       "career_stage": "Stage 1: L&D Foundations",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "Maria Bloom/Ikon Images Many large companies have invested significant amounts of time and capital into sustainability reporting. In 2022, the European Union’s ambitious sustainability reporting framework, the Corporate Sustainability Reporting Directive, was projected to generate approximately €1.7 billion (about $1.8 billion) in one-off costs and €1.9 billion in recurring costs. Even in less reg...",
+      "summary": "Andrew Baker/Ikon Images As of 2024, over 38 million Americans were providing unpaid care to an older adult. Almost two-thirds of them, 62%, were doing so while working. That means that 16% of all active U.S. workers were helping out an aging parent or loved one while simultaneously holding down a job, often while also […]",
       "why_relevant": "Published by Tier-1 authority (MIT Sloan Management Review (Workforce & AI)) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -139,7 +140,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "d22e79439f9dfbd7ce4dfff72f4635c48be5353ae537f25582325318d008d961",
+      "canonical_hash": "efa3d60261eb560805923a687889868dec7e45708b334251a50c05e135f2c641",
       "score_breakdown": {
         "career_relevance": 90.0,
         "practical_ld_relevance": 50.0,
@@ -152,26 +153,26 @@
       }
     },
     "challenge": {
-      "title": "Design a Microlearning Campaign Blueprint for SIMBA Spark",
-      "minutes": 40,
-      "instructions": "Create a 5-day microlearning sequence (3 minutes/day) focusing on a critical workplace skill with knowledge-check quizzes and reflection prompts.",
-      "deliverable": "SIMBA Spark Microlearning Journey Sequence Document"
+      "title": "Construct a Commercial Business Case for an Advanced Certification Programme",
+      "minutes": 45,
+      "instructions": "Formulate a financial justification deck detailing: Problem Statement, Target Cohort, Direct Cost, Productivity Enablement, and Projected ROI over 12 months.",
+      "deliverable": "L&D Commercial Business Case Executive Deck (PowerPoint / PDF)"
     },
     "portfolio_evidence": {
-      "artifact_type": "Competency & Skill-Gap Audit Model",
-      "description": "Role-based competency dictionary with behavioral indicators and self/manager assessment rubrics."
+      "artifact_type": "Strategic AI in HR & L&D Capability Roadmap",
+      "description": "Strategic blueprint outlining the rollout of AI tools, microlearning integrations, and digital workforce capability."
     },
     "three_actions": {
-      "learn": "Complete 'Future of healthcare: Extinction or accelerated evolution?' and 'How CFOs can make AI pay off' (Self-paced + Self-paced).",
-      "apply": "Design a Microlearning Campaign Blueprint for SIMBA Spark (40 mins).",
-      "capture": "Save 'Competency & Skill-Gap Audit Model' to your professional career portfolio."
+      "learn": "Complete 'Prenuvo’s Andrew Lacy on making healthcare proactive' and 'Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin' (Self-paced + Self-paced).",
+      "apply": "Construct a Commercial Business Case for an Advanced Certification Programme (45 mins).",
+      "capture": "Save 'Strategic AI in HR & L&D Capability Roadmap' to your professional career portfolio."
     },
     "reflection_questions": [
       "What critical insight from this week's resources challenges our current approach at TD Africa?",
       "How can the practical challenge deliverable be integrated into upcoming talent review or training cycles?",
       "What behavioral shift in leadership or capability development did this study reveal?"
     ],
-    "next_action": "Complete the 'Design a Microlearning Campaign Blueprint for SIMBA Spark' and archive the evidence in your portfolio before next Monday."
+    "next_action": "Complete the 'Construct a Commercial Business Case for an Advanced Certification Programme' and archive the evidence in your portfolio before next Monday."
   },
   "competencies": [
     {
@@ -616,7 +617,7 @@
     }
   },
   "history_summary": {
-    "total_recommended": 42,
+    "total_recommended": 45,
     "completed": 0,
     "in_progress": 0,
     "applied": 0,
@@ -653,27 +654,28 @@
   ],
   "top_free_resources": [
     {
-      "title": "Future of healthcare: Extinction or accelerated evolution?",
+      "title": "Prenuvo’s Andrew Lacy on making healthcare proactive",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/the-future-of-healthcare",
-      "date_published": "2026-11-09T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/featured-insights/prenuvos-andrew-lacy-on-making-healthcare-proactive",
+      "date_published": "2026-11-13T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
+        "Skills-based organizations",
         "AI Transformation",
-        "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "Talent Development",
+        "Talent Management"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
-      "relevance_score": 77.5,
+      "relevance_score": 86.2,
       "free": true,
-      "summary": "Shapers of healthcare’s future must evolve under relentless economic pressure. To avoid extinction, they must harness AI and biopharma breakthroughs to innovate clinical and business models.",
+      "summary": "The founder of the whole-body MRI company explains why disease is a process, not binary, and how data and coaching can change a patient’s health trajectory.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
-      "td_africa_application": "Apply the frameworks from 'Future of healthcare: Extinction or accelerated evolution?' directly to refine TD Africa's annual TNA cycle, integrate modular lessons into SIMBA Spark microlearning, and deliver measurable capability metrics for executive reporting.",
+      "td_africa_application": "Apply the frameworks from 'Prenuvo’s Andrew Lacy on making healthcare proactive' directly to refine TD Africa's annual TNA cycle, integrate modular lessons into SIMBA Spark microlearning, and deliver measurable capability metrics for executive reporting.",
       "practical_application": "",
       "free_alternative": null,
       "status": "NOT STARTED",
@@ -682,38 +684,38 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "267e96cc803fcf9dfe76aa209dac2606fb00096cb6517ca92f45154fae43d8bb",
+      "canonical_hash": "f0be26ed2017e61a68a52ec07dcf1a93c31f5e550a11c61a2ab218e1e9814a2d",
       "score_breakdown": {
-        "career_relevance": 60.0,
+        "career_relevance": 95.0,
         "practical_ld_relevance": 50.0,
         "talent_management": 90.0,
         "quality_credibility": 100.0,
         "free_accessibility": 100.0,
         "recency": 100.0,
         "depth_value": 90.0,
-        "total_score": 77.5
+        "total_score": 86.2
       }
     },
     {
-      "title": "How CFOs can make AI pay off",
+      "title": "Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-cfos-can-make-ai-pay-off",
-      "date_published": "2026-11-09T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin",
+      "date_published": "2026-11-16T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "Creating value from AI in finance—and beyond—requires setting measurable targets and redesigning processes. Here’s how.",
+      "summary": "A data center sector leader discusses how shifting economics, energy constraints, and a looming connectivity bottleneck are impacting AI infrastructure development.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "Use this resource to pilot a structured 9-Box talent assessment and succession slate across one critical department at TD Africa.",
@@ -724,7 +726,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "ba3da67288a5f7aa1b6160b6b40a8450023307e33787f97ae545232499808e6f",
+      "canonical_hash": "39a1002a453a13fd621f14cdfcc2294a5b931077b3ed25dfa9fcf76c0bbac5fd",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -737,25 +739,25 @@
       }
     },
     {
-      "title": "Could aviation at last be close to earning its wings?",
+      "title": "Solving Britain’s energy bottlenecks: The £78 billion-a-year opportunity for cleaner, more affordable power",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/travel/our-insights/could-aviation-at-last-be-close-to-earning-its-wings",
-      "date_published": "2026-11-06T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/uk/our-insights/solving-britains-energy-bottlenecks-the-78-billion-pounds-a-year-opportunity-for-cleaner-more-affordable-power",
+      "date_published": "2026-11-16T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "The aviation value chain’s recent performance tells divergent stories: More airlines are creating value, and more are doing so consistently—yet the industry still cannot cover its cost of capital.",
+      "summary": "Companies that address the toughest bottlenecks in Britain’s power system could capture part of a £78 billion-a-year opportunity while helping deliver cleaner, more affordable, and more reliable power.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -766,7 +768,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "0ad5c626f351e653055368801bcba631454d104850b7e1c108af384fa78ae745",
+      "canonical_hash": "99af192aadadd5f4337ee8e3685b805bef15852f3d061b2d2ed74eac8c194528",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -779,25 +781,25 @@
       }
     },
     {
-      "title": "Suomen suuryritysten kasvumahdollisuus: välikatsaus",
+      "title": "The CEO’s role in leading on sustainability",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/fi/our-insights/suomen-suuryritysten-kasvumahdollisuus-valikatsaus",
-      "date_published": "2026-11-06T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ceos-role-in-leading-on-sustainability",
+      "date_published": "2026-11-16T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "Vuosi sitten tutkimuksemme osoitti, että Suomen suurimmat listatut yhtiöt ovat kasvaneet selvästi hitaammin kuin globaalit verrokit. Näemme jo myönteistä kehitystä – seuraavaksi kasvua on aika vauhdittaa suurilla liikkeillä.",
+      "summary": "Sustainability is a defining challenge of our time. Here’s how CEOs can move beyond merely balancing competing demands to actively creating strategic advantage.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -808,7 +810,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "0415f29da7d43cd9616b8b7daf1b2ffe02fe7175fbe24e244428600df08bda5b",
+      "canonical_hash": "87ea50f401357c7bcb2b90609d97de07892b20b516e3f70330eb10fbbd94e9d8",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -821,25 +823,25 @@
       }
     },
     {
-      "title": "How AI is transforming automotive quality operations",
+      "title": "Always orbiting: How consumers plan travel experiences now",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/automotive-and-assembly/our-insights/how-ai-is-transforming-automotive-quality-operations",
-      "date_published": "2026-11-06T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/industries/travel/our-insights/always-orbiting-how-consumers-plan-travel-experiences-now",
+      "date_published": "2026-11-13T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "Yoav Levy, cofounder and CEO of Upstream, explains how AI can reduce warranty and recall costs through early issue detection, accelerated investigations, and targeted countermeasures.",
+      "summary": "Most travelers keep researching after they book a trip. The travel industry needs to spark interest early, stay engaged with customers, and give them reasons to stick with their original choices.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -850,7 +852,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "24fc70766eca2651fc1d05f54ce34f1709b6d3a4e2a239754975e1645cfd0a2f",
+      "canonical_hash": "326dd7a6fe37e6c886e25643e8920d7a184733ffc468327fd8ca5e555ae58a7d",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -863,25 +865,25 @@
       }
     },
     {
-      "title": "Assessing the growth trajectory of Finland’s largest companies",
+      "title": "Separating signal from noise: The always-on finance intelligence layer",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/assessing-the-growth-trajectory-of-finlands-largest-companies",
-      "date_published": "2026-11-06T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/separating-signal-from-noise-the-always-on-finance-intelligence-layer",
+      "date_published": "2026-11-13T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "A year after revealing the growth gap between the country’s largest publicly listed companies and their global peers, we find positive movement—now it’s time to accelerate, with bigger moves.",
+      "summary": "A suite of AI-powered tools can be integrated into finance functions to dramatically improve decision-making. Here’s how.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -892,7 +894,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "e0be11922533f0f33782853b1928a9574377e9282fc092ad493a5af17048d77e",
+      "canonical_hash": "1a2495f6c71fc7d1c3dd88ac49bc16cdf15a9488c9dd3f2d4c036b8939b3a9f2",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -905,25 +907,25 @@
       }
     },
     {
-      "title": "Reinventing the channel: How can your partner ecosystem fuel AI growth?",
+      "title": "Programmatic M&A in Australia: The most reliable way to unlock value",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/reinventing-the-channel-how-can-your-partner-ecosystem-fuel-ai-growth",
-      "date_published": "2026-11-05T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/programmatic-m-and-a-in-australia-the-most-reliable-way-to-unlock-value",
+      "date_published": "2026-11-12T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "AI presents an opportunity for technology vendors to reinvent their sales channels. This comprehensive overhaul would require five key moves.",
+      "summary": "Fewer than one in 20 Australian-listed companies pursued programmatic M&A over the past decade, but they delivered the highest excess shareholder returns of any cohort.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -934,7 +936,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "e29592332b53342a48ae649dced9262ccd62465c403358a3cc2b926549611a61",
+      "canonical_hash": "766fcc22821575ab8be96ee34115a96368a5ac8957cf1101c36deb24c5f5c51e",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,
@@ -947,25 +949,25 @@
       }
     },
     {
-      "title": "Quality for quantity: The gains from investing in population health",
+      "title": "Rural healthcare and America’s $340 billion workforce earnings opportunity",
       "provider": "McKinsey Organization & People Strategy Insights",
       "type": "Research Report / Whitepaper",
-      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/quality-for-quantity-the-gains-from-investing-in-population-health",
-      "date_published": "2026-11-05T00:00:00+00:00",
-      "date_discovered": "2026-11-09T15:23:18.981217+00:00",
+      "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/rural-healthcare-and-americas-340-billion-dollar-workforce-earnings-opportunity",
+      "date_published": "2026-11-12T00:00:00+00:00",
+      "date_discovered": "2026-11-16T14:58:37.949878+00:00",
       "duration": "Self-paced",
       "cost": "100% Free",
       "pricing_type": "Free Content",
       "topics": [
-        "Future of Work",
-        "AI Transformation",
+        "Skills-based organizations",
         "Talent Management",
-        "Skills-based organizations"
+        "Future of Work",
+        "AI Transformation"
       ],
       "career_stage": "Stage 4: Talent Development & Talent Management",
       "relevance_score": 77.5,
       "free": true,
-      "summary": "McKinsey Senior Partners Drew Ungerman and Pooja Kumar discuss the massive opportunities available to improve quality of life and economies by investing in three aspects of population health.",
+      "summary": "Rural facilities are closing as staffing shortages worsen. Yet 38 million “bridge workers”—nearly 100 times the national workforce shortage—could move into nursing and allied health roles and gain economic mobility.",
       "why_relevant": "Published by Tier-1 authority (McKinsey Organization & People Strategy Insights) addressing core capability areas.",
       "td_africa_application": "",
       "practical_application": "",
@@ -976,7 +978,7 @@
       "registration_deadline": null,
       "location": "Virtual / Online",
       "speaker_or_author": null,
-      "canonical_hash": "205304ca42fd1020eeb271fbdfe152aad603ed3dedeaf21c473695527786c309",
+      "canonical_hash": "cc0132177464dfeb660f2630f05a90b559e401a41a80d8cc7ac7a5aa542f0cbe",
       "score_breakdown": {
         "career_relevance": 60.0,
         "practical_ld_relevance": 50.0,

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-09T15:23:23.056479+00:00",
-  "total_seen": 42,
+  "last_updated": "2026-11-16T14:58:44.575843+00:00",
+  "total_seen": 45,
   "seen_urls": {
     "https://www.open.edu/openlearn/education-development/learning-workplace/content-section-0": {
       "title": "Workplace Learning and Capability Development",
@@ -295,6 +295,27 @@
       "date_seen": "2026-11-09T15:23:23.056262+00:00",
       "score": 77.5,
       "doi": null
+    },
+    "https://www.mckinsey.com/featured-insights/prenuvos-andrew-lacy-on-making-healthcare-proactive": {
+      "title": "Prenuvo’s Andrew Lacy on making healthcare proactive",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-16T14:58:44.574881+00:00",
+      "score": 86.2,
+      "doi": null
+    },
+    "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin": {
+      "title": "Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-16T14:58:44.575403+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help": {
+      "title": "The Silent Eldercare Crisis: How Leaders Can Help",
+      "provider": "MIT Sloan Management Review (Workforce & AI)",
+      "date_seen": "2026-11-16T14:58:44.575629+00:00",
+      "score": 77.5,
+      "doi": null
     }
   },
   "seen_hashes": {
@@ -507,6 +528,21 @@
       "title": "Do More With Sustainability Data",
       "url": "https://sloanreview.mit.edu/article/do-more-with-sustainability-data",
       "date_seen": "2026-11-09T15:23:23.056262+00:00"
+    },
+    "f0be26ed2017e61a68a52ec07dcf1a93c31f5e550a11c61a2ab218e1e9814a2d": {
+      "title": "Prenuvo’s Andrew Lacy on making healthcare proactive",
+      "url": "https://www.mckinsey.com/featured-insights/prenuvos-andrew-lacy-on-making-healthcare-proactive",
+      "date_seen": "2026-11-16T14:58:44.574881+00:00"
+    },
+    "39a1002a453a13fd621f14cdfcc2294a5b931077b3ed25dfa9fcf76c0bbac5fd": {
+      "title": "Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin",
+      "date_seen": "2026-11-16T14:58:44.575403+00:00"
+    },
+    "efa3d60261eb560805923a687889868dec7e45708b334251a50c05e135f2c641": {
+      "title": "The Silent Eldercare Crisis: How Leaders Can Help",
+      "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help",
+      "date_seen": "2026-11-16T14:58:44.575629+00:00"
     }
   }
 }
