@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-16T14:58:44.575843+00:00",
-  "total_seen": 45,
+  "last_updated": "2026-11-23T17:31:30.304467+00:00",
+  "total_seen": 48,
   "seen_urls": {
     "https://www.open.edu/openlearn/education-development/learning-workplace/content-section-0": {
       "title": "Workplace Learning and Capability Development",
@@ -316,6 +316,27 @@
       "date_seen": "2026-11-16T14:58:44.575629+00:00",
       "score": 77.5,
       "doi": null
+    },
+    "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work": {
+      "title": "The unit of activation: How industrial companies can make AI work",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-23T17:31:30.303697+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/featured-insights/future-of-asia/future-of-asia-podcasts/is-japan-due-for-a-business-reset": {
+      "title": "Is Japan due for a business reset?",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-23T17:31:30.304090+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future": {
+      "title": "Building pharma’s laboratory of the future",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-23T17:31:30.304297+00:00",
+      "score": 77.5,
+      "doi": null
     }
   },
   "seen_hashes": {
@@ -543,6 +564,21 @@
       "title": "The Silent Eldercare Crisis: How Leaders Can Help",
       "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help",
       "date_seen": "2026-11-16T14:58:44.575629+00:00"
+    },
+    "292bd2e9ac0fc1eb4015cb50c5973ce2e22a5a6ff18699db48bd0bff267acf83": {
+      "title": "The unit of activation: How industrial companies can make AI work",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
+      "date_seen": "2026-11-23T17:31:30.303697+00:00"
+    },
+    "5da501b2277e80efd178933499669e4f2336963a77784e2a61f62f6ef293dad9": {
+      "title": "Is Japan due for a business reset?",
+      "url": "https://www.mckinsey.com/featured-insights/future-of-asia/future-of-asia-podcasts/is-japan-due-for-a-business-reset",
+      "date_seen": "2026-11-23T17:31:30.304090+00:00"
+    },
+    "38bf4a5760617213dcea517451f4f1a57a29458a1799853d45c66e08f394abe7": {
+      "title": "Building pharma’s laboratory of the future",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future",
+      "date_seen": "2026-11-23T17:31:30.304297+00:00"
     }
   }
 }
