@@ -1,8 +1,8 @@
 {
   "user": "Emuesiri Jessica Agbabune",
-  "last_updated": "2026-11-23T17:31:30.305263+00:00",
+  "last_updated": "2026-11-30T18:31:40.040566+00:00",
   "summary": {
-    "total_recommended": 48,
+    "total_recommended": 51,
     "completed": 0,
     "in_progress": 0,
     "applied": 0,
@@ -1069,6 +1069,72 @@
       "relevance_score": 77.5,
       "week_recommended": 48,
       "date_recommended": "2026-11-23T17:31:30.304462+00:00",
+      "status": "NOT STARTED",
+      "rating": null,
+      "key_learning": "",
+      "workplace_application": "",
+      "portfolio_evidence": ""
+    },
+    {
+      "title": "The pharma operations reset: Choosing what matters",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+      "type": "Research Report / Whitepaper",
+      "pricing_type": "Free Content",
+      "topics": [
+        "Talent Management",
+        "Future of Work",
+        "AI Transformation",
+        "Skills-based organizations"
+      ],
+      "career_stage": "Stage 4: Talent Development & Talent Management",
+      "relevance_score": 77.5,
+      "week_recommended": 49,
+      "date_recommended": "2026-11-30T18:31:40.039399+00:00",
+      "status": "NOT STARTED",
+      "rating": null,
+      "key_learning": "",
+      "workplace_application": "",
+      "portfolio_evidence": ""
+    },
+    {
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "type": "Research Report / Whitepaper",
+      "pricing_type": "Free Content",
+      "topics": [
+        "Talent Management",
+        "Future of Work",
+        "AI Transformation",
+        "Skills-based organizations"
+      ],
+      "career_stage": "Stage 4: Talent Development & Talent Management",
+      "relevance_score": 77.5,
+      "week_recommended": 49,
+      "date_recommended": "2026-11-30T18:31:40.039587+00:00",
+      "status": "NOT STARTED",
+      "rating": null,
+      "key_learning": "",
+      "workplace_application": "",
+      "portfolio_evidence": ""
+    },
+    {
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "provider": "MIT Sloan Management Review (Workforce & AI)",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders",
+      "type": "Research Report / Whitepaper",
+      "pricing_type": "Free Content",
+      "topics": [
+        "Skills Strategy",
+        "AI Governance",
+        "People Analytics",
+        "Talent Agility"
+      ],
+      "career_stage": "Stage 1: L&D Foundations",
+      "relevance_score": 77.5,
+      "week_recommended": 49,
+      "date_recommended": "2026-11-30T18:31:40.039770+00:00",
       "status": "NOT STARTED",
       "rating": null,
       "key_learning": "",

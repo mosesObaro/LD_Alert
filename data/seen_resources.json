@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23T17:31:30.304467+00:00",
-  "total_seen": 48,
+  "last_updated": "2026-11-30T18:31:40.039774+00:00",
+  "total_seen": 51,
   "seen_urls": {
     "https://www.open.edu/openlearn/education-development/learning-workplace/content-section-0": {
       "title": "Workplace Learning and Capability Development",
@@ -337,6 +337,27 @@
       "date_seen": "2026-11-23T17:31:30.304297+00:00",
       "score": 77.5,
       "doi": null
+    },
+    "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters": {
+      "title": "The pharma operations reset: Choosing what matters",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-30T18:31:40.039003+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients": {
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-11-30T18:31:40.039414+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders": {
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "provider": "MIT Sloan Management Review (Workforce & AI)",
+      "date_seen": "2026-11-30T18:31:40.039598+00:00",
+      "score": 77.5,
+      "doi": null
     }
   },
   "seen_hashes": {
@@ -579,6 +600,21 @@
       "title": "Building pharma’s laboratory of the future",
       "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future",
       "date_seen": "2026-11-23T17:31:30.304297+00:00"
+    },
+    "559c8031da2c62eef949ba08e77187ccb41b9c515d9a3da67ca599808ca7d135": {
+      "title": "The pharma operations reset: Choosing what matters",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+      "date_seen": "2026-11-30T18:31:40.039003+00:00"
+    },
+    "3da13766595a82f207e76bd86139ea888081c91f7e1f952a1c5586a1d3e70c8c": {
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "date_seen": "2026-11-30T18:31:40.039414+00:00"
+    },
+    "ead9af41506b5ec71fd872d632c083610a85d426fc6f2f59e59dbdae0ff89292": {
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders",
+      "date_seen": "2026-11-30T18:31:40.039598+00:00"
     }
   }
 }
