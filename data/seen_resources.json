@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T18:31:40.039774+00:00",
-  "total_seen": 51,
+  "last_updated": "2026-12-07T18:37:19.427417+00:00",
+  "total_seen": 54,
   "seen_urls": {
     "https://www.open.edu/openlearn/education-development/learning-workplace/content-section-0": {
       "title": "Workplace Learning and Capability Development",
@@ -358,6 +358,27 @@
       "date_seen": "2026-11-30T18:31:40.039598+00:00",
       "score": 77.5,
       "doi": null
+    },
+    "https://ssir.org/articles/entry/philanthropy-building-the-talent-market": {
+      "title": "Building the Talent Market to Meet New Philanthropic Ambitions (Blog)",
+      "provider": "Stanford Social Innovation Review (SSIR)",
+      "date_seen": "2026-12-07T18:37:19.426630+00:00",
+      "score": 86.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups": {
+      "title": "Mastering the high-stakes art of pharma production ramp-ups",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-12-07T18:37:19.427075+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action": {
+      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-12-07T18:37:19.427260+00:00",
+      "score": 77.5,
+      "doi": null
     }
   },
   "seen_hashes": {
@@ -615,6 +636,21 @@
       "title": "Four Habits of Tech-Savvy Leaders",
       "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders",
       "date_seen": "2026-11-30T18:31:40.039598+00:00"
+    },
+    "00c6f8e90d2f15ba744db360cc2b4fd15cbf22d8cbd499dea989b6309a5f14b4": {
+      "title": "Building the Talent Market to Meet New Philanthropic Ambitions (Blog)",
+      "url": "https://ssir.org/articles/entry/philanthropy-building-the-talent-market",
+      "date_seen": "2026-12-07T18:37:19.426630+00:00"
+    },
+    "bdcb203739c9f0d9fc72c12052a1bf0f3cec6b160b924ea70154cc439e18a2be": {
+      "title": "Mastering the high-stakes art of pharma production ramp-ups",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
+      "date_seen": "2026-12-07T18:37:19.427075+00:00"
+    },
+    "b048be6ddc51f8aab33de0d5e6b5005c89b91bb40cf497c2b2112d1cb8831317": {
+      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+      "date_seen": "2026-12-07T18:37:19.427260+00:00"
     }
   }
 }
