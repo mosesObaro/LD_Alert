@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T18:37:19.427417+00:00",
-  "total_seen": 54,
+  "last_updated": "2026-12-15T00:44:41.607706+00:00",
+  "total_seen": 57,
   "seen_urls": {
     "https://www.open.edu/openlearn/education-development/learning-workplace/content-section-0": {
       "title": "Workplace Learning and Capability Development",
@@ -379,6 +379,27 @@
       "date_seen": "2026-12-07T18:37:19.427260+00:00",
       "score": 77.5,
       "doi": null
+    },
+    "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely": {
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-12-15T00:44:41.606692+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value": {
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "provider": "McKinsey Organization & People Strategy Insights",
+      "date_seen": "2026-12-15T00:44:41.607210+00:00",
+      "score": 77.5,
+      "doi": null
+    },
+    "https://ssir.org/articles/entry/ssir-global-community-top-stories-2026": {
+      "title": "Our Global Community (Blog)",
+      "provider": "Stanford Social Innovation Review (SSIR)",
+      "date_seen": "2026-12-15T00:44:41.607476+00:00",
+      "score": 77.5,
+      "doi": null
     }
   },
   "seen_hashes": {
@@ -651,6 +672,21 @@
       "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
       "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
       "date_seen": "2026-12-07T18:37:19.427260+00:00"
+    },
+    "f9bced8f928300db8567a68620326096eae3734c6135c9f8d72ecd5288775810": {
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "date_seen": "2026-12-15T00:44:41.606692+00:00"
+    },
+    "e3f6beff6085536a6a1ecb8a5278f26988885d92726548a30ceabadf51523d0f": {
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+      "date_seen": "2026-12-15T00:44:41.607210+00:00"
+    },
+    "eb19dfcd2aafd04b27e1870278b03f1f92a86f0504132eec4f77c6d51570f424": {
+      "title": "Our Global Community (Blog)",
+      "url": "https://ssir.org/articles/entry/ssir-global-community-top-stories-2026",
+      "date_seen": "2026-12-15T00:44:41.607476+00:00"
     }
   }
 }
